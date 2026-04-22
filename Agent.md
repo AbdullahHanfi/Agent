@@ -32,6 +32,10 @@ These rules ensure maintainability, safety, and developer velocity within a .NET
     
 -   **W-6 (MUST):** Ask the user for assumptions if context is missing, and ask for edge cases or validation steps before finalizing a feature.
 
+-   **W-7.1 (MUST):** don't performing unprompted refactoring or changing code that is not directly related to the requested task.
+
+-   **W-7.2 (MUST):** when modifying files keep the Git diff as small as absolutely possible.
+
 ---
 
 
